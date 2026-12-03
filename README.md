@@ -10,4 +10,7 @@ configuration of HP LaserJet printer to connect to your home wifi over printer's
 7. click wifi button on printer
 8. if wifi button led turns off then click it again
 
+after all this, enter the printers IP in the webbrowser, go to network > wifi direct and turn off
+
 tested on: HP LaserJet M110w
+
